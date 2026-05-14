@@ -1,3 +1,7 @@
-# index.md
+# Product Specifications
 
-Placeholder for docs/product-specs/index.md
+Index of product specifications for the Bluefin AI project.
+
+## Documents
+- [New User Onboarding](new-user-onboarding.md)
+- [User Journey](USER_JOURNEY.md)
