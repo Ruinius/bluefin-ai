@@ -1,11 +1,11 @@
 # Document Index
 
-This file maintains the index of documentation and the project structure for the `tarsier-ai` project.
+This file maintains the index of documentation and the project structure for the `bluefin-ai` project.
 
 ## Folder Structure
 
 ```text
-tarsier-ai/
+bluefin-ai/
 ├── .venv/                  # Python virtual environment
 ├── docs/
 │   ├── design-docs/
@@ -28,7 +28,8 @@ tarsier-ai/
 │   ├── PRODUCT_SENSE.md
 │   ├── QUALITY_SCORE.md
 │   ├── RELIABILITY.md
-│   └── SECURITY.md
+│   ├── SECURITY.md
+│   └── STYLING_GUIDE.md
 ├── AGENTS.md               # Document index and folder structure (this file)
 ├── ARCHITECTURE.md         # Architecture overview
 ├── LICENSE                 # Apache 2.0 License
@@ -50,3 +51,4 @@ tarsier-ai/
 - [docs/QUALITY_SCORE.md](docs/QUALITY_SCORE.md) - Quality score documentation.
 - [docs/RELIABILITY.md](docs/RELIABILITY.md) - Reliability documentation.
 - [docs/SECURITY.md](docs/SECURITY.md) - Security documentation.
+- [docs/STYLING_GUIDE.md](docs/STYLING_GUIDE.md) - Styling guide.

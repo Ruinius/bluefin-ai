@@ -1,5 +1,5 @@
 def main():
-    print("Hello from tarsier-ai!")
+    print("Hello from bluefin-ai!")
 
 
 if __name__ == "__main__":
