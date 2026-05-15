@@ -101,12 +101,19 @@ main { flex: 1; display: flex; flex-direction: column; overflow: auto; padding: 
   padding: var(--space-5);
   box-shadow: var(--shadow-low);
   transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
-  cursor: pointer;
   flex: 0 0 auto;
 }
-.card:hover { transform: translateY(-2px); box-shadow: var(--shadow-medium); }
 .card h3 { font-family: var(--font-headings); font-size: 18px; margin-bottom: var(--space-1); }
 .card .caption { font-family: var(--font-secondary); font-size: 13px; color: var(--text-secondary); }
+
+.workspace-card, .template-card, .integration-card, .external-link-card {
+  cursor: pointer;
+}
+.workspace-card:hover, .template-card:hover, .integration-card:hover, .external-link-card:hover {
+  transform: translateY(-2px); 
+  box-shadow: var(--shadow-medium); 
+}
+
 .workspace-card { width: 280px; }
 .template-card { width: 160px; height: 180px; text-align: center; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: var(--space-4); }
 
